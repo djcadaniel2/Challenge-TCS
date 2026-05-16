@@ -1,0 +1,13 @@
+# .env.example
+
+# Puerto del servidor
+PORT=3000
+
+# MongoDB
+MONGO_URL=mongodb://localhost:27017/tcs_challenge
+
+# Directorio de recibos
+RECEIPTS_DIR=./receipts
+
+# Node Environment
+NODE_ENV=development

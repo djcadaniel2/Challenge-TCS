@@ -1,0 +1,10 @@
+{
+  "receiptId": "REC-c5fc573a-21cc-4557-84be-28b7a3c8ca39",
+  "transactionId": "c5fc573a-21cc-4557-84be-28b7a3c8ca39",
+  "userId": "user-1",
+  "amount": 500,
+  "description": "Compra de llanta",
+  "status": "APPROVED",
+  "processedAt": "2026-05-16T15:21:35.813Z",
+  "message": "Transacción aprobada exitosamente"
+}

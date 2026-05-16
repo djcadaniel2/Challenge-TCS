@@ -1,0 +1,42 @@
+# .dockerignore
+
+# Node modules
+node_modules
+npm-debug.log
+package-lock.json
+
+# TypeScript compilado
+dist
+
+# Tests
+tests
+coverage
+jest.config.js
+*.test.ts
+
+# Git
+.git
+.gitignore
+
+# Environment
+.env
+.env.*
+
+# Receipts
+receipts
+
+# Docs
+README.md
+*.md
+AWS_ARCHITECTURE.md
+
+# IDE
+.vscode
+.idea
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
